@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="250" viewBox="0 0 820 250">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#e3f2ea"/>
+      <stop offset=".45" stop-color="#e3f2ea" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 0H48V48" fill="none" stroke="#619681" stroke-opacity=".22"/>
+    </pattern>
+    <path id="ridge" d="M-160 94C-150 23-80 20-42-45S60-98 94-54 228 48 165 75 76 57 38 87-176 169-160 94Z"/>
+    <g id="hill" fill="none" stroke="#84b5a0" stroke-width="1.1">
+      <use href="#ridge" transform="scale(2.2)"/>
+      <use href="#ridge" transform="scale(2)"/>
+      <use href="#ridge" transform="scale(1.8)"/>
+      <use href="#ridge" transform="scale(1.6)"/>
+      <use href="#ridge" transform="scale(1.4)"/>
+      <use href="#ridge" transform="scale(1.2)"/>
+      <use href="#ridge"/>
+      <use href="#ridge" transform="scale(.8)"/>
+      <use href="#ridge" transform="scale(.6)"/>
+      <use href="#ridge" transform="scale(.4)"/>
+      <use href="#ridge" transform="scale(.2)"/>
+    </g>
+    <path id="river" d="M286 285C346 239 298 183 398 168S446 61 551 70 662 36 699-25"/>
+  </defs>
+  <path fill="#d2ebdd" d="M0 0H820V250H0Z"/>
+  <path fill="#b2dcc1" d="M330-10C388 72 313 90 377 134S454 207 531 176 596 66 675 81 743 106 849 25V-10Z"/>
+  <path fill="#b8dfc8" d="M610 255Q684 129 756 178T855 175V255Z"/>
+  <g opacity=".62">
+    <use href="#hill" transform="translate(382 -5) rotate(-30) scale(.8)"/>
+    <use href="#hill" transform="translate(812 188) rotate(131) scale(.86)"/>
+    <use href="#hill" transform="translate(210 284) rotate(-10) scale(.7)"/>
+  </g>
+  <path fill="url(#grid)" d="M0 0H820V250H0Z"/>
+  <use href="#river" stroke="white" stroke-width="18" fill="none"/>
+  <use href="#river" stroke="#91cfcd" stroke-width="12" fill="none"/>
+  <g fill="none" stroke="#fff" stroke-width="3">
+    <path d="M177 276 305 146 379 112 474 140 540 116 680 160 832 146M303-20 314 82 378 112 462 219 455 265M543 116 519 257M608-11 651 85 679 160 659 267"/>
+  </g>
+  <path d="M305 146 379 112 474 140 540 116 680 160" fill="none" stroke="#13725d" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 8"/>
+  <g fill="#f9fffc" stroke="#147660" stroke-width="3">
+    <circle cx="305" cy="146" r="6"/><circle cx="474" cy="140" r="6"/><circle cx="680" cy="160" r="6"/>
+  </g>
+  <ellipse cx="540" cy="116" rx="22" ry="8" fill="#126751" opacity=".17"/>
+  <path d="M540 116C531 105 511 85 511 68a29 29 0 1 1 58 0C569 85 549 105 540 116Z" fill="#066a51" stroke="#f1fff5" stroke-width="3"/>
+  <circle cx="540" cy="68" r="10" fill="#fff"/>
+  <path fill="url(#fade)" d="M0 0H820V250H0Z"/>
+</svg>
